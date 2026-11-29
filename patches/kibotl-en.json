@@ -4,22 +4,22 @@
   "kind": "azurpromilia-jp-yostar",
   "version": "v1.0-3273853",
   "url": "https://github.com/KiboTL/text/releases/download/v1.0-3219598/en.zip",
-  "archive_sha256": "f8e7a53713306c1d1db430b7f76ae0c9be2a2d836b6f5262c5e09c24d5e50263",
-  "archive_size": 209642597,
+  "archive_sha256": "e35d6b9c4330b4e1d20a00198fa6e71bee73bfdb9ac796c71df9aaa34e2ec2d1",
+  "archive_size": 209616711,
   "game_build": "3273853",
   "files": [
     {
       "member": "vstring.bytes",
       "dest": "AzurPromiliaJP_Data/.res/raw_base_package/BundleFiles/heqmts9lcjdvbupu0x2wpg.r",
-      "sha256": "66ee9e9ddfc1de8e4543d2ab0a3f6881316f37e9474f582926df37e8272def6c",
-      "size": 140429029,
+      "sha256": "c14242dab99cb8becdccea2b174a00d3f1c7097877bec3c79fd6d328327541f9",
+      "size": 140404417,
       "before_sha256": "60e09fa31ac7e43e2a74cb7e722cf19b3331a188817125a086a57a17a34987ee",
       "before_size": 134055486
     },
     {
       "member": "table_data.bytes",
       "dest": "AzurPromiliaJP_Data/.res/raw_streaming_package/BundleFiles/5g1m5b4sbqlfalcxoaquw.r",
-      "sha256": "e624a3c0f4f12d7cbcb949130db6fadedc050a5e05d7a644629987f8daa01b15",
+      "sha256": "e315b244b0f4b4e9062e9a0b33c51e68abbc071abf305d8e9825e4ca46d635b2",
       "size": 28840130,
       "before_sha256": "4369839fd46cd2c821f33dc2b92c46cc87f4413a215be0abe17461ec743896c2",
       "before_size": 28840130
@@ -27,8 +27,8 @@
     {
       "member": "static-text.r",
       "dest": "AzurPromiliaJP_Data/.res/default_package/BundleFiles/h3y7ujukwn9qbhoqhzkkg.r",
-      "sha256": "d6afb982d443b1081436a3b46a691ee4a11636d0ac2f9ffda7a4300ecd725130",
-      "size": 4991755,
+      "sha256": "f56b3958c0c293e4de8ca26309e8c098b944da7cd144ac7b4672714cd2c1c48f",
+      "size": 4991756,
       "before_sha256": "9771462bacb96c7ee544fe53d0d2a4e56e3576b1336d2a2ec6653bfef1a6a138",
       "before_size": 4993822
     }
