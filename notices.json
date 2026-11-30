@@ -9,6 +9,14 @@
       ],
       "below": "0.1.0b23",
       "link": "https://github.com/frostlinuxdev/nadare/releases/tag/v0.1.0b23"
+    },
+    {
+      "id": "azur-english-patch-2026-11",
+      "text": "English patch: temporarily unavailable. The English patch changed its download format, and Nadare can’t install it right now. A fix is coming in the next Nadare update. If the patch is already on, it stays on.",
+      "severity": "info",
+      "kinds": [
+        "azurpromilia-jp-yostar"
+      ]
     }
   ]
 }
