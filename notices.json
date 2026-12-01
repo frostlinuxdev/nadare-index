@@ -11,9 +11,10 @@
       "link": "https://github.com/frostlinuxdev/nadare/releases/tag/v0.1.0b23"
     },
     {
-      "id": "azur-english-patch-2026-11",
-      "text": "English patch: temporarily unavailable. The English patch changed its download format, and Nadare can’t install it right now. A fix is coming in the next Nadare update. If the patch is already on, it stays on.",
+      "id": "azur-english-b29",
+      "text": "English for Azur Promilia is back in Nadare 0.1.0b29: update Nadare, then pick a translation in the Language row on the game page (CPDD or torikushiii).",
       "severity": "info",
+      "below": "0.1.0b29",
       "kinds": [
         "azurpromilia-jp-yostar"
       ]
