@@ -18,6 +18,16 @@
       "kinds": [
         "azurpromilia-jp-yostar"
       ]
+    },
+    {
+      "id": "azur-cpdd-b31",
+      "text": "CPDD's English patcher closing right after it starts? Its newer versions need a Windows file that Proton lacks. Update Nadare to 0.1.0b31: it supplies that file, and falls back to an older CPDD if a new one still crashes.",
+      "severity": "warn",
+      "kinds": [
+        "azurpromilia-jp-yostar"
+      ],
+      "below": "0.1.0b31",
+      "link": "https://github.com/frostlinuxdev/nadare/releases/tag/v0.1.0b31"
     }
   ]
 }
