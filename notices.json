@@ -18,15 +18,6 @@
       "kinds": [
         "azurpromilia-jp-yostar"
       ]
-    },
-    {
-      "id": "czn-maintenance-restart",
-      "text": "Chaos Zero Nightmare: if you press Launch during STOVE maintenance, this Nadare says 'log in first' and keeps saying it afterwards. Your login is fine: after maintenance ends, restart Nadare and press Launch. Fixed in the next release.",
-      "severity": "info",
-      "kinds": [
-        "stove-czn"
-      ],
-      "below": "0.1.0b31"
     }
   ]
 }
