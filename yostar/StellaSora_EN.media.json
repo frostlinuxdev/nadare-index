@@ -6,12 +6,16 @@
       "url": "https://stellasora.global/news/1930"
     },
     {
-      "image": "https://launcher-pkg-ss-en.yo-star.com/prod/StellaSora_EN/banner/f4ff4c430fc1140ae0eb898d764eeb01.png",
-      "url": "https://stellasora.global/news/5251"
+      "image": "https://launcher-pkg-ss-en.yo-star.com/prod/StellaSora_EN/banner/e0c0a116efba37ae429ff4aca68d8d3f.png",
+      "url": "https://stellasora.global/news/5259"
     },
     {
-      "image": "https://launcher-pkg-ss-en.yo-star.com/prod/StellaSora_EN/banner/e16769efdbc9b5a1cbb5b9fc7483af7a.png",
-      "url": "https://stellasora.global/news/5083"
+      "image": "https://launcher-pkg-ss-en.yo-star.com/prod/StellaSora_EN/banner/026fae5d66c03d5dbf2a7493def8cf03.png",
+      "url": "https://stellasora.global/news/5264"
+    },
+    {
+      "image": "https://launcher-pkg-ss-en.yo-star.com/prod/StellaSora_EN/banner/f4ff4c430fc1140ae0eb898d764eeb01.png",
+      "url": "https://stellasora.global/news/5251"
     },
     {
       "image": "https://launcher-pkg-ss-en.yo-star.com/prod/StellaSora_EN/banner/35ad5a247488000ac21ac5ae4f6d1acc.png",
@@ -23,5 +27,5 @@
     }
   ],
   "game_tag": "StellaSora_EN",
-  "generated_at": "2026-12-02T20:07:33+00:00"
+  "generated_at": "2026-12-03T03:07:37+00:00"
 }
