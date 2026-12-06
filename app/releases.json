@@ -59,6 +59,11 @@
       "x86_64": {
         "sha256": "5ee7e20cf80bb4e2109fca6f27416a8cb3de453b7cd9b9e1bd4746a92779e8dd"
       }
+    },
+    "0.1.0b33": {
+      "x86_64": {
+        "sha256": "56ac2fcb7c3f3ec158026af18d732c0d11fc83d81db076ea1a05e1b76ba3f4f3"
+      }
     }
   },
   "schema": 1
