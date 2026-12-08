@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "tool": "torikushiii-en",
+  "repo": "torikushiii/AzurPromiliaEnglish",
+  "generated_at": "2026-12-08T22:06:26Z",
+  "releases": [
+    {
+      "tag": "v1.7.12",
+      "file": "AP-English-Patcher-v1.7.12.zip",
+      "url": "https://github.com/torikushiii/AzurPromiliaEnglish/releases/download/v1.7.12/AP-English-Patcher-v1.7.12.zip",
+      "sha256": "39a64b436c6884321842e3030276a91e105b7100e4c13ff5c5846d600973b083"
+    },
+    {
+      "tag": "v1.7.11",
+      "file": "AP-English-Patcher-v1.7.11.zip",
+      "url": "https://github.com/torikushiii/AzurPromiliaEnglish/releases/download/v1.7.11/AP-English-Patcher-v1.7.11.zip",
+      "sha256": "f0abd23a1b338b167e8b8d278bef3bc990d14cbe42ef008822a43839ca0dcf57"
+    },
+    {
+      "tag": "v1.7.10",
+      "file": "AP-English-Patcher-v1.7.10.zip",
+      "url": "https://github.com/torikushiii/AzurPromiliaEnglish/releases/download/v1.7.10/AP-English-Patcher-v1.7.10.zip",
+      "sha256": "da9e295ec870c89ba39bb84817b042fbd7ffd95c21ebc3028477259d7f72cdbc"
+    },
+    {
+      "tag": "v1.7.9",
+      "file": "AP-English-Patcher-v1.7.9.zip",
+      "url": "https://github.com/torikushiii/AzurPromiliaEnglish/releases/download/v1.7.9/AP-English-Patcher-v1.7.9.zip",
+      "sha256": "ff4905953b3bf27a46920cd31e283da0d323718a90b7caa9dbe6119255f74800"
+    },
+    {
+      "tag": "v1.7.8",
+      "file": "AP-English-Patcher-v1.7.8.zip",
+      "url": "https://github.com/torikushiii/AzurPromiliaEnglish/releases/download/v1.7.8/AP-English-Patcher-v1.7.8.zip",
+      "sha256": "96e8400a1b78cde712d89bed15ed59b1583fe9b157f28d7e276f53535d0a8b93"
+    }
+  ]
+}

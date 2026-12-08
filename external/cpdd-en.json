@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "tool": "cpdd-en",
+  "repo": "Lani27/azur-promilia-english-patch",
+  "generated_at": "2026-12-08T22:06:26Z",
+  "releases": [
+    {
+      "tag": "patcher-v0.6.30",
+      "file": "AzurPromiliaEnglish.exe",
+      "url": "https://github.com/Lani27/azur-promilia-english-patch/releases/download/patcher-v0.6.30/AzurPromiliaEnglish.exe",
+      "sha256": "41010399e51f913d796f5521aa19aeffa831b9d8187c3bd44ae0b8e449dc2bd9"
+    },
+    {
+      "tag": "patcher-v0.6.29",
+      "file": "AzurPromiliaEnglish.exe",
+      "url": "https://github.com/Lani27/azur-promilia-english-patch/releases/download/patcher-v0.6.29/AzurPromiliaEnglish.exe",
+      "sha256": "6988d328e0898faf5b0e54b0bbee7be6ed7ea726d12ebf119912548dbce96b27"
+    },
+    {
+      "tag": "patcher-v0.6.28",
+      "file": "AzurPromiliaEnglish.exe",
+      "url": "https://github.com/Lani27/azur-promilia-english-patch/releases/download/patcher-v0.6.28/AzurPromiliaEnglish.exe",
+      "sha256": "4f3acfc1a1ccd40ae6e474652315e8f756c299cb68b28efe40b5396da4bdf0ef"
+    },
+    {
+      "tag": "patcher-v0.6.27",
+      "file": "AzurPromiliaEnglish.exe",
+      "url": "https://github.com/Lani27/azur-promilia-english-patch/releases/download/patcher-v0.6.27/AzurPromiliaEnglish.exe",
+      "sha256": "42068e17045c1ae3166a24c1b7350785840f3c3b2d370396d04063323419d7db"
+    },
+    {
+      "tag": "patcher-v0.6.26",
+      "file": "AzurPromiliaEnglish.exe",
+      "url": "https://github.com/Lani27/azur-promilia-english-patch/releases/download/patcher-v0.6.26/AzurPromiliaEnglish.exe",
+      "sha256": "d4fde1c71a1c3e6730dc382b6977b44de2205fef2d24962a1c189ed5cc18b8f7"
+    }
+  ]
+}
