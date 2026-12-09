@@ -28,6 +28,21 @@
       ],
       "below": "0.1.0b31",
       "link": "https://github.com/frostlinuxdev/nadare/releases/tag/v0.1.0b31"
+    },
+    {
+      "id": "flatpak-32bit-b34",
+      "text": "Flatpak, Nadare 0.1.0b34 only: games will not start until the new 32-bit parts are installed. Press Install on the banner at the top, then Restart Nadare. Updating to 0.1.0b35 does this for you. AppImage users can ignore this.",
+      "severity": "warn",
+      "below": "0.1.0b35",
+      "above": "0.1.0b34",
+      "packaging": [
+        "flatpak"
+      ],
+      "link": "https://github.com/frostlinuxdev/nadare/releases/tag/v0.1.0b35",
+      "requires": [
+        "above",
+        "packaging"
+      ]
     }
   ]
 }
