@@ -2,10 +2,6 @@
   "background": "https://launcher-pkg-ark-en.yo-star.com/prod/Arknights_EN/launcher_background_img/fd886c3f327875dd9bc090cc9a1617cc.jpg",
   "banners": [
     {
-      "image": "https://launcher-pkg-ark-en.yo-star.com/prod/Arknights_EN/banner/d77ca70f76265cbe6c7c522906438472.jpg",
-      "url": ""
-    },
-    {
       "image": "https://launcher-pkg-ark-en.yo-star.com/prod/Arknights_EN/banner/86016d616b7114ae5b9810de4f3f2bfb.jpg",
       "url": ""
     },
@@ -20,12 +16,8 @@
     {
       "image": "https://launcher-pkg-ark-en.yo-star.com/prod/Arknights_EN/banner/d92ba4fe3dba7df30803e33754522b5f.png",
       "url": "https://yostar.store/collections/arknights"
-    },
-    {
-      "image": "https://launcher-pkg-ark-en.yo-star.com/prod/Arknights_EN/banner/133fb4ad56eab5d33a40fd62427cf133.png",
-      "url": "https://yostar.store/collections/arknights"
     }
   ],
   "game_tag": "Arknights_EN",
-  "generated_at": "2026-12-07T04:01:21+00:00"
+  "generated_at": "2026-12-10T14:52:52+00:00"
 }
