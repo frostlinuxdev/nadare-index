@@ -1,50 +1,6 @@
 {
   "notices": [
     {
-      "id": "wuwa-380-leftovers",
-      "text": "Wuthering Waves shows \"Fatal error\" after updating to 3.8? An older Nadare left the old 3.7 files in the game folder (about 26 GB). Update Nadare to 0.1.0b23, then open Wuthering Waves and press Repair files: it removes them.",
-      "severity": "warn",
-      "kinds": [
-        "direct-wuwa"
-      ],
-      "below": "0.1.0b23",
-      "link": "https://github.com/frostlinuxdev/nadare/releases/tag/v0.1.0b23"
-    },
-    {
-      "id": "azur-english-b29",
-      "text": "English for Azur Promilia is back in Nadare 0.1.0b29: update Nadare, then pick a translation in the Language row on the game page (CPDD or torikushiii).",
-      "severity": "info",
-      "below": "0.1.0b29",
-      "kinds": [
-        "azurpromilia-jp-yostar"
-      ]
-    },
-    {
-      "id": "azur-cpdd-b31",
-      "text": "CPDD's English patcher closing right after it starts? Its newer versions need a Windows file that Proton lacks. Update Nadare to 0.1.0b31: it supplies that file, and falls back to an older CPDD if a new one still crashes.",
-      "severity": "warn",
-      "kinds": [
-        "azurpromilia-jp-yostar"
-      ],
-      "below": "0.1.0b31",
-      "link": "https://github.com/frostlinuxdev/nadare/releases/tag/v0.1.0b31"
-    },
-    {
-      "id": "flatpak-32bit-b34",
-      "text": "Flatpak, Nadare 0.1.0b34 only: games will not start until the new 32-bit parts are installed. Press Install on the banner at the top, then Restart Nadare. Updating to 0.1.0b35 does this for you. AppImage users can ignore this.",
-      "severity": "warn",
-      "below": "0.1.0b35",
-      "above": "0.1.0b34",
-      "packaging": [
-        "flatpak"
-      ],
-      "link": "https://github.com/frostlinuxdev/nadare/releases/tag/v0.1.0b35",
-      "requires": [
-        "above",
-        "packaging"
-      ]
-    },
-    {
       "id": "silverpalace-drive-b37",
       "text": "Silver Palace stuck on its first-start download (error 108, the download starts over)? Update Nadare to 0.1.0b37: it gives the game a drive letter of its own, which fixes it. Existing installs switch at the next Play.",
       "severity": "warn",
