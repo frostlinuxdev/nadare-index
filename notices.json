@@ -43,6 +43,20 @@
         "above",
         "packaging"
       ]
+    },
+    {
+      "id": "silverpalace-drive-b37",
+      "text": "Silver Palace stuck on its first-start download (error 108, the download starts over)? Update Nadare to 0.1.0b37: it gives the game a drive letter of its own, which fixes it. Existing installs switch at the next Play.",
+      "severity": "warn",
+      "kinds": [
+        "direct-silverpalace"
+      ],
+      "below": "0.1.0b37",
+      "above": "0.1.0b36",
+      "link": "https://github.com/frostlinuxdev/nadare/releases/tag/v0.1.0b37",
+      "requires": [
+        "above"
+      ]
     }
   ]
 }
