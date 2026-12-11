@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-27",
+  "updated": "2026-12-11",
   "games": {
     "arknights-yostar": {
       "cover": [
@@ -799,6 +799,24 @@
           "orientation": "wide",
           "width": 1280,
           "height": 734
+        }
+      ]
+    },
+    "direct-silverpalace": {
+      "cover": [
+        {
+          "url": "https://s.elementagames.com/uploads/file/20260624/3ae4043903b25b0ac443b70209ce4c06.jpg",
+          "orientation": "wide",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "wide": [
+        {
+          "url": "https://s.elementagames.com/uploads/file/20260624/3ae4043903b25b0ac443b70209ce4c06.jpg",
+          "orientation": "wide",
+          "width": 1920,
+          "height": 1080
         }
       ]
     }
