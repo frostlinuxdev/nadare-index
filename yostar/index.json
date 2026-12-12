@@ -1,25 +1,25 @@
 {
   "Arknights_EN": {
     "media": "Arknights_EN.media.json",
-    "sha256": "1fe33e1787ee2c08b77ccdddfed5b4648622167bc30963653b7e6d238db63818",
+    "sha256": "b4e66025bcb21a5ed9baee74554cdb8b4bad5f9bb1e4a662d93ff50ac723b260",
     "url": "Arknights_EN.json",
     "version": "042.0.0"
   },
   "StellaSora_EN": {
     "media": "StellaSora_EN.media.json",
-    "sha256": "2f33bb2176b73b46bdcef022f584bc4c38c2da667b3545c64798e403c1005db6",
+    "sha256": "800dbc74eabb17d4f416b82e65c32da6405eea911bc4f64dc4adaf71b45f94cf",
     "url": "StellaSora_EN.json",
     "version": "2.0.0"
   },
   "azurpromilia-jp-yostar": {
     "media": "azurpromilia-jp-yostar.media.json",
-    "sha256": "b0f2699ecb05affb9ac6c96cae8afe6c0902656aedb9d9651da647b97e80ef8a",
+    "sha256": "c7bd7b81bb17309ad5211b9a1b0e931180f1bc5731bdbb4fbe66214cde6ff7be",
     "url": "azurpromilia-jp-yostar.json",
     "version": "1.0.2"
   },
   "hbr-yostar": {
     "media": "hbr-yostar.media.json",
-    "sha256": "95aeeed29cfc3bc74a6fd74833c5cd943575e14d1eb0ae040a965dd6c1da3e17",
+    "sha256": "5acc8f1db02f52fb842cc40d091acb87e665ca8f41eb071fd0dbefd7614220ec",
     "url": "hbr-yostar.json",
     "version": "4.0.3"
   }

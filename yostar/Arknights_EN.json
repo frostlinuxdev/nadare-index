@@ -1,4 +1,5 @@
 {
+  "backup_base_url": "https://launcher-pkg-ark-en-bk.yo-star.com/Arknights_EN-042.0.0-game",
   "base_url": "https://launcher-pkg-ark-en.yo-star.com/Arknights_EN-042.0.0-game",
   "files": [
     {
@@ -15613,6 +15614,6 @@
     }
   ],
   "game_tag": "Arknights_EN",
-  "generated_at": "2026-10-15T07:55:50+00:00",
+  "generated_at": "2026-12-12T06:51:43+00:00",
   "version": "042.0.0"
 }

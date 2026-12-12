@@ -1,4 +1,5 @@
 {
+  "backup_base_url": "https://launcher-pkg-azupro-jp-bk.yo-star.com/AZUPRO_JP-1.0.2-game",
   "base_url": "https://launcher-pkg-azupro-jp.yo-star.com/AZUPRO_JP-1.0.2-game",
   "files": [
     {
@@ -201498,6 +201499,6 @@
     }
   ],
   "game_tag": "AZUPRO_JP",
-  "generated_at": "2026-11-25T15:41:49+00:00",
+  "generated_at": "2026-12-12T06:51:47+00:00",
   "version": "1.0.2"
 }

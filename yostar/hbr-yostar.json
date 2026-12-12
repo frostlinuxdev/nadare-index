@@ -1,4 +1,5 @@
 {
+  "backup_base_url": "https://launcher-pkg-hbr-en-bk.yo-star.com/HeavenBurnsRed4.03",
   "base_url": "https://launcher-pkg-hbr-en.yo-star.com/HeavenBurnsRed4.03",
   "files": [
     {
@@ -109873,6 +109874,6 @@
     }
   ],
   "game_tag": "HBR_EN",
-  "generated_at": "2026-11-24T20:08:21+00:00",
+  "generated_at": "2026-12-12T06:51:44+00:00",
   "version": "4.0.3"
 }

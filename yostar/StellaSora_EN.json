@@ -1,4 +1,5 @@
 {
+  "backup_base_url": "https://launcher-pkg-ss-en-bk.yo-star.com/StellaSora_EN_2.0.0-game",
   "base_url": "https://launcher-pkg-ss-en.yo-star.com/StellaSora_EN_2.0.0-game",
   "files": [
     {
@@ -46273,6 +46274,6 @@
     }
   ],
   "game_tag": "StellaSora_EN",
-  "generated_at": "2026-10-20T08:49:01+00:00",
+  "generated_at": "2026-12-12T06:51:41+00:00",
   "version": "2.0.0"
 }
