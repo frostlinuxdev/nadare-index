@@ -16,12 +16,13 @@
     },
     {
       "id": "pgr-700-b41",
-      "text": "Punishing: Gray Raven 7.0.0 is out, but this Nadare still offers 4.9.0. Nadare 0.1.0b41, which installs and updates 7.0.0, is on its way today. Until then, don't point Nadare at a 7.0.0 folder from another launcher.",
+      "text": "Punishing: Gray Raven 7.0.0 needs Nadare 0.1.0b41: earlier versions only offer 4.9.0. Update Nadare, then update the game (about 7.2 GB from 4.9.0).",
       "severity": "warn",
       "kinds": [
         "direct-pgr"
       ],
-      "below": "0.1.0b41"
+      "below": "0.1.0b41",
+      "link": "https://github.com/frostlinuxdev/nadare/releases/tag/v0.1.0b41"
     }
   ]
 }
