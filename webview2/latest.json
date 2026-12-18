@@ -1,12 +1,12 @@
 {
   "sha256": [
+    "6cc7c2c8b4b220aac1d593aa80b1bec425933cfc5c57f2a0156409fc13580e01",
     "4fe15948ee6fc75d71cc12c45cb2ec22bc3e61c48ed524c0d2657aa36823e094",
     "00e9d4b9a1fc262393234092f4aa5ec565479caed2801d2df01634a7429674eb",
-    "e5b687c6ac28691e4d367f2f697e702f387cac7d41c3eacb28a81af1661ad81b",
-    "45769d66809a9652050f8a91ab5329881b65cc4123fe7c733841deefbef91bf6"
+    "e5b687c6ac28691e4d367f2f697e702f387cac7d41c3eacb28a81af1661ad81b"
   ],
-  "url": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/371669d6-917e-424e-9c94-899982e7db7a/MicrosoftEdgeWebView2RuntimeInstallerX64.exe",
-  "size": 295219424,
-  "last_modified": "Fri, 18 Dec 2026 00:29:44 GMT",
-  "checked_at": 1797554277
+  "url": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/d12b912b-206f-4527-a4ae-0133f69b69e6/MicrosoftEdgeWebView2RuntimeInstallerX64.exe",
+  "size": 295136992,
+  "last_modified": "Fri, 18 Dec 2026 18:47:26 GMT",
+  "checked_at": 1797619951
 }
