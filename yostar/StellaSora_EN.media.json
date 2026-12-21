@@ -6,6 +6,10 @@
       "url": "https://stellasora.global/news/1930"
     },
     {
+      "image": "https://launcher-pkg-ss-en.yo-star.com/prod/StellaSora_EN/banner/e535ddbe55780acb86775da8d843a874.png",
+      "url": "https://stellasora.global/news/5401"
+    },
+    {
       "image": "https://launcher-pkg-ss-en.yo-star.com/prod/StellaSora_EN/banner/5f1fe97ab4eb4ea2a56741fed3ecfc4a.png",
       "url": "https://stellasora.global/news/5400"
     },
@@ -23,5 +27,5 @@
     }
   ],
   "game_tag": "StellaSora_EN",
-  "generated_at": "2026-12-21T09:07:35+00:00"
+  "generated_at": "2026-12-21T10:07:16+00:00"
 }
