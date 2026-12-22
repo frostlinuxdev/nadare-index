@@ -1,9 +1,15 @@
 {
   "schema": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-22",
   "games": {
     "arknights-yostar": {
       "cover": [
+        {
+          "url": "https://webusstatic.yo-star.com/ark_us_web/assets/158590603753713906/aae7242af6eb584cbf65e03fbdcb4d73.jpg",
+          "orientation": "portrait",
+          "width": 3000,
+          "height": 4801
+        },
         {
           "url": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/10/18/VemajPmb.jpg",
           "orientation": "wide",
@@ -41,6 +47,12 @@
     "direct-bd2": {
       "cover": [
         {
+          "url": "https://www.browndust2.com/uploads/Nightmare_Winter_MO_1080x1920_c0c39ffd1c.jpg",
+          "orientation": "portrait",
+          "width": 1080,
+          "height": 1920
+        },
+        {
           "url": "https://www.browndust2.com/uploads/Wallpaper_illustration_2_Year_Anniversary_PC_3_1600x900_13656da038.jpg",
           "orientation": "wide",
           "width": 1600,
@@ -48,6 +60,12 @@
         }
       ],
       "wide": [
+        {
+          "url": "https://www.browndust2.com/web-assets/2026-09/01M2Q8WRR3RK8NA333JGPWS8K6/Chained%20soldier_B_PC_1920_1080.png",
+          "orientation": "wide",
+          "width": 1920,
+          "height": 1080
+        },
         {
           "url": "https://www.browndust2.com/uploads/Wallpaper_illustration_2_Year_Anniversary_PC_3_1600x900_13656da038.jpg",
           "orientation": "wide",
@@ -262,6 +280,12 @@
     },
     "direct-mongil": {
       "cover": [
+        {
+          "url": "https://sgimage.netmarble.com/images/netmarble/monster2/20260414/uvfy1776164812892.jpg",
+          "orientation": "portrait",
+          "width": 800,
+          "height": 1126
+        },
         {
           "url": "https://sgimage.netmarble.com/images/netmarble/monster2/20260305/m3sm1772674620510.jpg",
           "orientation": "wide",
