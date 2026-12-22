@@ -1,6 +1,14 @@
 {
   "notices": [
     {
+      "id": "wuwa-400-runner",
+      "text": "Wuthering Waves 4.0 needs DW-Proton 11.0-20. Nadare (0.1.0b25 or newer) downloads it automatically. If the game closes with \"Error code [40]: Failed to load kernel32.dll\", set its runner to \"Default · recommended\" in the game's settings. Reinstalling does not help.",
+      "severity": "warn",
+      "kinds": [
+        "direct-wuwa"
+      ]
+    },
+    {
       "id": "silverpalace-drive-b37",
       "text": "Silver Palace stuck on its first-start download (error 108, the download starts over)? Update Nadare to 0.1.0b37: it gives the game a drive letter of its own, which fixes it. Existing installs switch at the next Play.",
       "severity": "warn",
