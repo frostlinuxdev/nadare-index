@@ -2,8 +2,14 @@
   "format": 1,
   "tool": "torikushiii-en",
   "repo": "torikushiii/AzurPromiliaEnglish",
-  "generated_at": "2026-12-21T18:44:54Z",
+  "generated_at": "2026-12-22T08:42:55Z",
   "releases": [
+    {
+      "tag": "v1.7.20",
+      "file": "AP-English-Patcher-v1.7.20.zip",
+      "url": "https://github.com/torikushiii/AzurPromiliaEnglish/releases/download/v1.7.20/AP-English-Patcher-v1.7.20.zip",
+      "sha256": "b2c1528392f34d61fefe5c9c32af65423fc4a6e7d3273db4b11d60c18ea01b2a"
+    },
     {
       "tag": "v1.7.19",
       "file": "AP-English-Patcher-v1.7.19.zip",
@@ -27,12 +33,6 @@
       "file": "AP-English-Patcher-v1.7.16.zip",
       "url": "https://github.com/torikushiii/AzurPromiliaEnglish/releases/download/v1.7.16/AP-English-Patcher-v1.7.16.zip",
       "sha256": "9865306f567cc7f962aefe01feb05a79b671b419818e88e4502bf1e5dac7bf86"
-    },
-    {
-      "tag": "v1.7.15",
-      "file": "AP-English-Patcher-v1.7.15.zip",
-      "url": "https://github.com/torikushiii/AzurPromiliaEnglish/releases/download/v1.7.15/AP-English-Patcher-v1.7.15.zip",
-      "sha256": "5b70766c5f6749e625dac544ac922a4910e4a998e8af4ff1b3712d4c811ee4f2"
     }
   ]
 }
