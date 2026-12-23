@@ -6,7 +6,8 @@
       "severity": "warn",
       "kinds": [
         "direct-wuwa"
-      ]
+      ],
+      "until": "2026-12-24"
     },
     {
       "id": "silverpalace-drive-b37",
