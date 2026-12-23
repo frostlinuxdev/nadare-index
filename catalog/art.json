@@ -5,10 +5,10 @@
     "arknights-yostar": {
       "cover": [
         {
-          "url": "https://webusstatic.yo-star.com/ark_us_web/assets/158590603753713906/aae7242af6eb584cbf65e03fbdcb4d73.jpg",
-          "orientation": "portrait",
-          "width": 3000,
-          "height": 4801
+          "url": "https://launcher-pkg-ark-en.yo-star.com/prod/Arknights_EN/launcher_background_img/6ad7542eb48027291cf7b84a0f4f76a6.jpg",
+          "orientation": "wide",
+          "width": 1280,
+          "height": 734
         },
         {
           "url": "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/10/18/VemajPmb.jpg",
