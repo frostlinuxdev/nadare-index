@@ -34,15 +34,15 @@
       "link": "https://github.com/frostlinuxdev/nadare/releases/tag/v0.1.0b41"
     },
     {
-      "id": "nte-16-update-deletes-files",
-      "text": "Neverness to Everness: please don't update to 1.6 in Nadare yet. On the next Play, Perfect World's launcher deletes most of the game files, so you'd have to download the game twice. Already updated? Don't press Play until Nadare's next version. Your progress is on your account.",
+      "id": "nte-16-update-b44",
+      "text": "Neverness to Everness: update Nadare to 0.1.0b44 before you update the game or press Play. On older versions, game files can go missing and you'd have to download them again. Your progress is on your account.",
       "severity": "warn",
       "kinds": [
         "direct-nte"
       ],
       "fixed_in": "0.1.0b44",
       "until": "2027-01-31",
-      "added": "2026-12-22"
+      "added": "2026-12-23"
     }
   ]
 }
