@@ -29,6 +29,12 @@
     "direct-aethergazer": {
       "cover": [
         {
+          "url": "https://www.aethergazer.com/assets/bg-sp.34fbd98b.webp",
+          "orientation": "portrait",
+          "width": 2160,
+          "height": 3840
+        },
+        {
           "url": "https://www.aethergazer.com/assets/a1.53bc7f9c.jpg",
           "orientation": "wide",
           "width": 1600,
@@ -46,6 +52,12 @@
     },
     "direct-bd2": {
       "cover": [
+        {
+          "url": "https://www.browndust2.com/img/update/35th-anniversary/intro-background-mob.jpg?date=20260907",
+          "orientation": "portrait",
+          "width": 1080,
+          "height": 1560
+        },
         {
           "url": "https://www.browndust2.com/uploads/Nightmare_Winter_MO_1080x1920_c0c39ffd1c.jpg",
           "orientation": "portrait",
@@ -131,6 +143,12 @@
     "direct-genshin": {
       "cover": [
         {
+          "url": "https://act-webstatic.hoyoverse.com/puzzle/hk4e/pz_20Q7jWyI56/resource/puzzle/2026/11/24/e66e2f4f836488b03a76e73450101c61_8707624652093181462.png",
+          "orientation": "portrait",
+          "width": 1500,
+          "height": 3336
+        },
+        {
           "url": "https://cdn2.unrealengine.com/egs-genshinimpact-cognospherepteltd-s2-1200x1600-f33338ee244c.jpg",
           "orientation": "portrait",
           "width": 1200,
@@ -209,6 +227,12 @@
     "direct-gfl2-haoplay": {
       "cover": [
         {
+          "url": "https://res.17996cdn.net/gf2/home/261119/m.webp",
+          "orientation": "portrait",
+          "width": 1080,
+          "height": 2174
+        },
+        {
           "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/3308670/library_600x900_2x.jpg",
           "orientation": "portrait",
           "width": 600,
@@ -286,6 +310,12 @@
     },
     "direct-mongil": {
       "cover": [
+        {
+          "url": "https://sgimage.netmarble.com/images/netmarble/monster2/20260930/knrx1790729906915.jpg",
+          "orientation": "portrait",
+          "width": 800,
+          "height": 1800
+        },
         {
           "url": "https://sgimage.netmarble.com/images/netmarble/monster2/20260414/uvfy1776164812892.jpg",
           "orientation": "portrait",
@@ -485,6 +515,12 @@
     "direct-zzz": {
       "cover": [
         {
+          "url": "https://act-webstatic.hoyoverse.com/puzzle/zzz/pz_lflj2pdgML/resource/puzzle/2026/11/19/036598e92f70e9803673acb17b92f048_516248287225473757.png",
+          "orientation": "portrait",
+          "width": 750,
+          "height": 1414
+        },
+        {
           "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/bae92fe95e33651e06bf6fdaa877bcf44ac11918/library_capsule_2x.jpg?t=1792533213",
           "orientation": "portrait",
           "width": 600,
@@ -661,6 +697,12 @@
     "stove-czn": {
       "cover": [
         {
+          "url": "https://static-pubcomm.onstove.com/live/czn/brand/images/common/bg_main_mobile.webp",
+          "orientation": "portrait",
+          "width": 720,
+          "height": 1084
+        },
+        {
           "url": "https://static-pubcomm.onstove.com/live/czn/brand/images/common/bg_main.webp",
           "orientation": "wide",
           "width": 2560,
@@ -816,6 +858,12 @@
     },
     "azurpromilia-jp-yostar": {
       "cover": [
+        {
+          "url": "https://webstatic.jimi-global.com/web/static/azurpromilia.jimi-global.com/m/assets/xiaoyu-bg-BwbNbez8.jpg",
+          "orientation": "portrait",
+          "width": 1500,
+          "height": 3000
+        },
         {
           "url": "https://launcher-pkg-azupro-jp.yo-star.com/prod/AZUPRO_JP/launcher_background_img/794bc729cf5682f946a4e1b8d5c0e8c8.png",
           "orientation": "wide",
