@@ -257,6 +257,12 @@
     "direct-hsr": {
       "cover": [
         {
+          "url": "https://act-webstatic.hoyoverse.com/puzzle/hkrpg/pz_aRJfBdxni0/resource/puzzle/2026/12/10/2913bc340c3cedffeff7e52055853b04_1426281582466810680.png",
+          "orientation": "portrait",
+          "width": 749,
+          "height": 1333
+        },
+        {
           "url": "https://cdn2.unrealengine.com/1200x1600-en-1200x1600-bf45ffa1dc2d.jpg",
           "orientation": "portrait",
           "width": 1200,
