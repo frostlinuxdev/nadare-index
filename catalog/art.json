@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "games": {
     "arknights-yostar": {
       "cover": [
@@ -77,25 +77,25 @@
     "direct-endfield": {
       "cover": [
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4732690/eafa0bcd71aa11a86a5d512be6e390d03c08ae1b/library_capsule_2x.jpg?t=1792035845",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4732690/82aaec80559546dd309e7a9c93ba1a659c71ad91/library_capsule_2x.jpg?t=1797562003",
           "orientation": "portrait",
           "width": 600,
           "height": 900
         },
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4732690/eafa0bcd71aa11a86a5d512be6e390d03c08ae1b/library_capsule.jpg?t=1792035845",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4732690/82aaec80559546dd309e7a9c93ba1a659c71ad91/library_capsule.jpg?t=1797562003",
           "orientation": "portrait",
           "width": 300,
           "height": 450
         },
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4732690/770468547d2373a8f3aa4418100a9d7ca6d249b9/capsule_616x353_2x.jpg?t=1792035845",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4732690/b1c74ea3824baf024758036354dcd4db30e728b1/capsule_616x353_2x.jpg?t=1797562003",
           "orientation": "wide",
           "width": 1232,
           "height": 706
         },
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4732690/770468547d2373a8f3aa4418100a9d7ca6d249b9/capsule_616x353.jpg?t=1792035845",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4732690/b1c74ea3824baf024758036354dcd4db30e728b1/capsule_616x353.jpg?t=1797562003",
           "orientation": "wide",
           "width": 616,
           "height": 353
@@ -103,25 +103,25 @@
       ],
       "wide": [
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4732690/1f8059e92e7f33e41b68b973ca1c80e926586028/library_hero_2x.jpg?t=1792035845",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4732690/87fc16ecec818d5664b16ff8905c1dbd5a67698d/library_hero_2x.jpg?t=1797562003",
           "orientation": "wide",
           "width": 3840,
           "height": 1240
         },
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4732690/1f8059e92e7f33e41b68b973ca1c80e926586028/library_hero.jpg?t=1792035845",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4732690/87fc16ecec818d5664b16ff8905c1dbd5a67698d/library_hero.jpg?t=1797562003",
           "orientation": "wide",
           "width": 1920,
           "height": 620
         },
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4732690/8706edd47de4d7fa8d99e7265e3905448b718397/page_bg_raw.jpg?t=1792035845",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4732690/d3d583f53a49ae632f69bdd408a909dd7dd1f917/page_bg_raw.jpg?t=1797562003",
           "orientation": "wide",
           "width": 1920,
           "height": 1080
         },
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4732690/770468547d2373a8f3aa4418100a9d7ca6d249b9/capsule_616x353_2x.jpg?t=1792035845",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4732690/b1c74ea3824baf024758036354dcd4db30e728b1/capsule_616x353_2x.jpg?t=1797562003",
           "orientation": "wide",
           "width": 1232,
           "height": 706
@@ -317,51 +317,51 @@
     "direct-nte": {
       "cover": [
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4508340/16832211144b503de106bc80976c31e3f8c0b9b0/library_capsule_2x.jpg?t=1794352536",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4508340/f468614e4e48af3f13437c874d4102631df8d4d0/library_capsule_2x.jpg?t=1797979779",
           "orientation": "portrait",
           "width": 600,
           "height": 900
         },
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4508340/16832211144b503de106bc80976c31e3f8c0b9b0/library_capsule.jpg?t=1794352536",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4508340/f468614e4e48af3f13437c874d4102631df8d4d0/library_capsule.jpg?t=1797979779",
           "orientation": "portrait",
           "width": 300,
           "height": 450
         },
         {
-          "url": "https://nte.perfectworld.com/public/images/cover260930/box3-slide1.jpg",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4508340/1c6678f890ddf527f6c72ff59931fd858aa673b0/capsule_616x353_2x.jpg?t=1797979779",
           "orientation": "wide",
-          "width": 1920,
-          "height": 1080
+          "width": 1232,
+          "height": 706
         },
         {
-          "url": "https://nte.perfectworld.com/public/images/cover260930/box1.jpg",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4508340/1c6678f890ddf527f6c72ff59931fd858aa673b0/capsule_616x353.jpg?t=1797979779",
           "orientation": "wide",
-          "width": 2559,
-          "height": 1564
+          "width": 616,
+          "height": 353
         }
       ],
       "wide": [
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4508340/257348ba9eeb8da35a6d9d4fbce345ea0a79fd4e/library_hero_2x.jpg?t=1794352536",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4508340/1edd1dcf4c8e009896071e660fa3a3c479b3db50/library_hero_2x.jpg?t=1797979779",
           "orientation": "wide",
           "width": 3840,
           "height": 1240
         },
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4508340/257348ba9eeb8da35a6d9d4fbce345ea0a79fd4e/library_hero.jpg?t=1794352536",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4508340/1edd1dcf4c8e009896071e660fa3a3c479b3db50/library_hero.jpg?t=1797979779",
           "orientation": "wide",
           "width": 1920,
           "height": 620
         },
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4508340/02c8df3439fb43d44aaf257b3c7cb29581f6cf0d/page_bg_raw.jpg?t=1794352536",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4508340/1c3cfca0e28685a9c9ec4d8daf9631c4aa334733/page_bg_raw.jpg?t=1797979779",
           "orientation": "wide",
           "width": 1920,
           "height": 1080
         },
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4508340/7b0e5e52177c31e204ee784ba91ad2362e03abc0/capsule_616x353_2x.jpg?t=1794352536",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4508340/1c6678f890ddf527f6c72ff59931fd858aa673b0/capsule_616x353_2x.jpg?t=1797979779",
           "orientation": "wide",
           "width": 1232,
           "height": 706
@@ -371,25 +371,25 @@
     "direct-pgr": {
       "cover": [
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4125930/0a573b29b987ee0fcad7ab19e38a0bd41ab569f9/library_capsule_2x.jpg?t=1793846420",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4125930/b5f8f31812e8f9a98503daa23d7b5191543e397a/library_capsule_2x.jpg?t=1797473898",
           "orientation": "portrait",
           "width": 600,
           "height": 900
         },
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4125930/0a573b29b987ee0fcad7ab19e38a0bd41ab569f9/library_capsule.jpg?t=1793846420",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4125930/b5f8f31812e8f9a98503daa23d7b5191543e397a/library_capsule.jpg?t=1797473898",
           "orientation": "portrait",
           "width": 300,
           "height": 450
         },
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4125930/1dd210f742314e6e73093c64147da76156453a37/capsule_616x353_2x.jpg?t=1793846420",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4125930/08526652cdd7532b0ee40570937d1ea3f2eae2d6/capsule_616x353_2x.jpg?t=1797473898",
           "orientation": "wide",
           "width": 1232,
           "height": 706
         },
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4125930/1dd210f742314e6e73093c64147da76156453a37/capsule_616x353.jpg?t=1793846420",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4125930/08526652cdd7532b0ee40570937d1ea3f2eae2d6/capsule_616x353.jpg?t=1797473898",
           "orientation": "wide",
           "width": 616,
           "height": 353
@@ -397,25 +397,25 @@
       ],
       "wide": [
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4125930/866e0b6d9bffcbad6e9a919282d66daf7cc315e8/library_hero_2x.jpg?t=1793846420",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4125930/5123d902def55688f251e8111f57c74c255b0cab/library_hero_2x.jpg?t=1797473898",
           "orientation": "wide",
           "width": 3840,
           "height": 1240
         },
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4125930/866e0b6d9bffcbad6e9a919282d66daf7cc315e8/library_hero.jpg?t=1793846420",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4125930/5123d902def55688f251e8111f57c74c255b0cab/library_hero.jpg?t=1797473898",
           "orientation": "wide",
           "width": 1920,
           "height": 620
         },
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4125930/f39a881f9ca891a87f184dd6947c9c0550765252/page_bg_raw.jpg?t=1793846420",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4125930/ab64b0c98b09bc473eed38896a731779767da168/page_bg_raw.jpg?t=1797473898",
           "orientation": "wide",
           "width": 1920,
           "height": 1080
         },
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4125930/1dd210f742314e6e73093c64147da76156453a37/capsule_616x353_2x.jpg?t=1793846420",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4125930/08526652cdd7532b0ee40570937d1ea3f2eae2d6/capsule_616x353_2x.jpg?t=1797473898",
           "orientation": "wide",
           "width": 1232,
           "height": 706
@@ -425,25 +425,25 @@
     "direct-wuwa": {
       "cover": [
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/075494dcac9d43280880c549c9c0c783020ae7e1/library_capsule_2x.jpg?t=1794439536",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/7e9a8e28de4ee160563b127ad5aa794a81b5d408/library_capsule_2x.jpg?t=1797895525",
           "orientation": "portrait",
           "width": 600,
           "height": 900
         },
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/075494dcac9d43280880c549c9c0c783020ae7e1/library_capsule.jpg?t=1794439536",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/7e9a8e28de4ee160563b127ad5aa794a81b5d408/library_capsule.jpg?t=1797895525",
           "orientation": "portrait",
           "width": 300,
           "height": 450
         },
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/f931f564645583c14392447002d0cfaffb89520d/capsule_616x353_2x.jpg?t=1794439536",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/26db10332b217f5ec22e57e13e4a334f5dcb6bff/capsule_616x353_2x.jpg?t=1797895525",
           "orientation": "wide",
           "width": 1232,
           "height": 706
         },
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/f931f564645583c14392447002d0cfaffb89520d/capsule_616x353.jpg?t=1794439536",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/26db10332b217f5ec22e57e13e4a334f5dcb6bff/capsule_616x353.jpg?t=1797895525",
           "orientation": "wide",
           "width": 616,
           "height": 353
@@ -451,25 +451,25 @@
       ],
       "wide": [
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/8f7dac33feeee60a6d5959371150d2b04700755f/library_hero_2x.jpg?t=1794439536",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/9347fb4ac15d97524fec465b4d550a3078e14471/library_hero_2x.jpg?t=1797895525",
           "orientation": "wide",
           "width": 3840,
           "height": 1240
         },
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/8f7dac33feeee60a6d5959371150d2b04700755f/library_hero.jpg?t=1794439536",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/9347fb4ac15d97524fec465b4d550a3078e14471/library_hero.jpg?t=1797895525",
           "orientation": "wide",
           "width": 1920,
           "height": 620
         },
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/07794ba537c2496a4ec8e060fedcd5afa56c6ac0/page_bg_raw.jpg?t=1794439536",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/361828c041d5819e91257092da7b1a33143c9d7b/page_bg_raw.jpg?t=1797895525",
           "orientation": "wide",
           "width": 1920,
           "height": 1080
         },
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/f931f564645583c14392447002d0cfaffb89520d/capsule_616x353_2x.jpg?t=1794439536",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/26db10332b217f5ec22e57e13e4a334f5dcb6bff/capsule_616x353_2x.jpg?t=1797895525",
           "orientation": "wide",
           "width": 1232,
           "height": 706
@@ -685,25 +685,25 @@
     "direct-dna": {
       "cover": [
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3950020/0c19ce9b923d8f7ba1f49bbb57fa43dba56366a8/library_capsule_2x.jpg?t=1792462693",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3950020/c4b21eed22e129d8cf7050c784cbd032906eaa7d/library_capsule_2x.jpg?t=1796085621",
           "orientation": "portrait",
           "width": 600,
           "height": 900
         },
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3950020/0c19ce9b923d8f7ba1f49bbb57fa43dba56366a8/library_capsule.jpg?t=1792462693",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3950020/c4b21eed22e129d8cf7050c784cbd032906eaa7d/library_capsule.jpg?t=1796085621",
           "orientation": "portrait",
           "width": 300,
           "height": 450
         },
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3950020/994c69e09684d4d63309ad23f27ea70cc7f29990/capsule_616x353_2x.jpg?t=1792462693",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3950020/650aa83070e91fac9df5d4f72d12605fae15f247/capsule_616x353_2x.jpg?t=1796085621",
           "orientation": "wide",
           "width": 1232,
           "height": 706
         },
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3950020/994c69e09684d4d63309ad23f27ea70cc7f29990/capsule_616x353.jpg?t=1792462693",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3950020/650aa83070e91fac9df5d4f72d12605fae15f247/capsule_616x353.jpg?t=1796085621",
           "orientation": "wide",
           "width": 616,
           "height": 353
@@ -711,25 +711,25 @@
       ],
       "wide": [
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3950020/cd5b2435c6a0bb340f2e2b283135e2f7fb038b1c/library_hero_2x.jpg?t=1792462693",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3950020/77eb8b2c3dced10069f4c80bc50da1d1a9b8ebab/library_hero_2x.jpg?t=1796085621",
           "orientation": "wide",
           "width": 3840,
           "height": 1240
         },
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3950020/cd5b2435c6a0bb340f2e2b283135e2f7fb038b1c/library_hero.jpg?t=1792462693",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3950020/77eb8b2c3dced10069f4c80bc50da1d1a9b8ebab/library_hero.jpg?t=1796085621",
           "orientation": "wide",
           "width": 1920,
           "height": 620
         },
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3950020/ebb3a23d3f41acbaf18cef7fcb98cf12b7e70679/page_bg_raw.jpg?t=1792462693",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3950020/ebb3a23d3f41acbaf18cef7fcb98cf12b7e70679/page_bg_raw.jpg?t=1796085621",
           "orientation": "wide",
-          "width": 1438,
-          "height": 810
+          "width": 1920,
+          "height": 1080
         },
         {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3950020/994c69e09684d4d63309ad23f27ea70cc7f29990/capsule_616x353_2x.jpg?t=1792462693",
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3950020/650aa83070e91fac9df5d4f72d12605fae15f247/capsule_616x353_2x.jpg?t=1796085621",
           "orientation": "wide",
           "width": 1232,
           "height": 706
