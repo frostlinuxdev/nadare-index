@@ -43,6 +43,19 @@
       "fixed_in": "0.1.0b44",
       "until": "2027-01-31",
       "added": "2026-12-23"
+    },
+    {
+      "id": "flatpak-update-b45",
+      "text": "Nadare 0.1.0b45 is out. The Flatpak version doesn't update itself: update Nadare in your software store (Discover, GNOME Software or Bazaar), then restart Nadare.",
+      "severity": "info",
+      "below": "0.1.0b44",
+      "packaging": [
+        "flatpak"
+      ],
+      "requires": [
+        "packaging"
+      ],
+      "added": "2026-12-24"
     }
   ]
 }
