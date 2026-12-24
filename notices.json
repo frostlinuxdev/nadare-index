@@ -7,6 +7,7 @@
       "kinds": [
         "direct-wuwa"
       ],
+      "below": "0.1.0b45",
       "until": "2026-12-24"
     },
     {
