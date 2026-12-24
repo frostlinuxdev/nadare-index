@@ -1,5 +1,22 @@
 {
-  "epoch": 1,
+  "epoch": 2,
+  "games": {
+    "direct-wuwa": {
+      "dwproton": {
+        "from_version": "4.0",
+        "needs_family": true,
+        "published_at": "2026-12-21T14:02:53Z",
+        "sha256": "166747a792e18030c7629d95f0637ee0f07e467e52290cafc858d713d6e5d934",
+        "size": 353132780,
+        "tag": "dwproton-11.0-20",
+        "tested": {
+          "date": "2026-12-21",
+          "report": "https://github.com/dawn-winery/dwproton-mirror/releases/tag/dwproton-11.0-20",
+          "yes": true
+        }
+      }
+    }
+  },
   "runners": {
     "dwproton": {
       "critical": true,
