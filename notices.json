@@ -47,16 +47,6 @@
         "packaging"
       ],
       "added": "2026-12-24"
-    },
-    {
-      "id": "nikke-domain-2026-12",
-      "text": "NIKKE: older launchers contact nikkelauncher.com, which a stranger registered on Dec 24. NIKKE says its Dec 27 launcher update fixes this. Before Play, check that Launcher/intl_service/redirecturl.ini is not missing or empty, then let the launcher update.",
-      "severity": "warn",
-      "kinds": [
-        "launcher-nikke"
-      ],
-      "until": "2027-01-31",
-      "added": "2026-12-27"
     }
   ]
 }
