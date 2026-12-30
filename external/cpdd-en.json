@@ -2,8 +2,14 @@
   "format": 1,
   "tool": "cpdd-en",
   "repo": "Lani27/azur-promilia-english-patch",
-  "generated_at": "2026-12-30T16:42:28Z",
+  "generated_at": "2026-12-30T18:45:00Z",
   "releases": [
+    {
+      "tag": "patcher-v0.6.47",
+      "file": "AzurPromiliaEnglish.exe",
+      "url": "https://github.com/Lani27/azur-promilia-english-patch/releases/download/patcher-v0.6.47/AzurPromiliaEnglish.exe",
+      "sha256": "58f237bc5fc1ecc32f24b6260e417af7cb231a1b74724598706e458a0a26c946"
+    },
     {
       "tag": "patcher-v0.6.46",
       "file": "AzurPromiliaEnglish.exe",
@@ -27,12 +33,6 @@
       "file": "AzurPromiliaEnglish.exe",
       "url": "https://github.com/Lani27/azur-promilia-english-patch/releases/download/patcher-v0.6.43/AzurPromiliaEnglish.exe",
       "sha256": "4ffebf271b23687d3ce20247f8949701ec95b23bd6e30fa224ff5535635004d6"
-    },
-    {
-      "tag": "patcher-v0.6.42",
-      "file": "AzurPromiliaEnglish.exe",
-      "url": "https://github.com/Lani27/azur-promilia-english-patch/releases/download/patcher-v0.6.42/AzurPromiliaEnglish.exe",
-      "sha256": "c0edda152f4b5e6dda264f94a2720d18da6f45c54235c8418b750b53d7d83449"
     }
   ]
 }
